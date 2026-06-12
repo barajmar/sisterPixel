@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Direct to Customer</title>
+    <link rel="stylesheet" href="dtc.css">
+</head>
+<body>
+<button onclick="document.location='index.html'">Home</button> 
+<img src="Branding Packages.png">
+<button onclick="document.location='index.html'">Home</button> 
+<div class="popup" id="popup">
+<h2>Under Construction!</h2>
+<p>Our DTC site is being updated with some awesome projects, in the meantime, 
+    please have our pricing list. <br>Thank you for your patience!</p>
+    <button type="button" onclick="closePopup()">OK</button>
+</div>
+
+<script>
+    let popup = document.getElementById("popup");
+    
+    function openPopup(){
+        popup.classList.add("openpopup");
+    }
+
+    function closePopup(){
+        popup.classList.remove("openpopup");
+    }
+    
+    openPopup();
+</script>
+
+</body>
+<footer> 
+    © 2025 Sister Pixel <a href="mailto: maria@sisterpixel.com">info</a>
+</footer>
+</html>

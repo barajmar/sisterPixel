@@ -1,0 +1,40 @@
+body
+{
+    background-color: #dc62a5;
+    font-family: 'copperplate', Courier, monospace;
+}
+
+.topdiv
+{
+  background-color:  #EC78B8;
+  padding-bottom: 20px;
+  margin-left: -10px;
+  margin-right: -10px;
+  margin-top:-10px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  height: 20px;
+  text-align: center;
+  font-size: 20px;
+  word-spacing: 10px;
+}
+
+button
+{
+  color:#EC78B8;
+  background-color:#000000;
+  font-size: 20px;
+  font-family: 'Courier New', Courier, monospace;
+  border: none;
+  border-radius: 12px;
+}
+
+a
+{
+    text-decoration: none;
+    color: black;
+}
+a:hover
+{
+    color: pink;
+}
