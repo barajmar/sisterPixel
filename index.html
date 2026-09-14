@@ -1,121 +1,153 @@
 <!DOCTYPE html>
 <html lang="en">
+<head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-     <head>
-        <link rel="icon" href="favicon.ico">
-        <title>Sister Pixel</title>
-        <link rel="stylesheet" href="main.css">    
-    </head>
-    <body>
-        <!-- Navigation bar-->
-        <nav>
-            <div class="topdiv">
-                <a class="topmenu" href="#Work">Work </a>
-                <!-- Add the links for Skills, Projects and Recommendation here -->
-                <a class="topmenu" href="#services">Services </a>
-                <a class="topmenu" href="#About">About</a>
-                <button onclick="document.location='contactForm.html'">Contact Us</button>
-              </div>  
-         </nav>
+    <link rel="icon" href="favicon.ico">
+    <title>Sister Pixel</title>
+    <link rel="stylesheet" href="main.css">    
+</head>
+<body>
+    <!-- Navigation bar-->
+    <nav>
+        <div class="topdiv">
+            <a class="topmenu" href="#Work">Work</a>
+            <a class="topmenu" href="#services">Services</a>
+            <a class="topmenu" href="#About">About</a>
+            <button onclick="document.location='contactForm.html'">Contact Us</button>
+        </div>  
+    </nav>
+
     <div class="bgimg">
-       <h1>WEB DEV · MERCH · BRANDING</h1><hr>
-        </div>
+        <br>
+        <h1>WEB DEV · AUDIOBOOK POST</h1><hr>
+    </div>
     
-        <button onclick="topFunction()" id="myBtn" title="Go to top">Top</button>
+    <button onclick="topFunction()" id="myBtn" title="Go to top">Top</button>
 
-
+    <!-- WORK / CAROUSEL SECTION -->
     <div class="Work">
         <section id="Work">
-        <h2>Our Work</h2><br><br>
-        <div class="items">
-        <div class="item"><a href="https://www.frightnightaudio.com"><img src="Fright nIGHT aUDIO.png" alt="MERCH" style="width:300px;height:300px; border-radius: 1rem;" title="Merch" class="frightNight"></a></div>
-        <div class="item"><a href="https://lacasadenerd.com"><img src="La casa de Nerd.png" alt="NERDS" style="width:300px;height:300px; border-radius: 1rem;" title="NERRDS" class="frightNight"></a></div>
-        <div class="item"><a href="DTC.html"><img src="LEC.png" alt="DTC" style="width:300px; height:300px; border-radius:1rem;" title="DTC"></a></div>
-        </div>
-        <br><br>
-    </section>
+            <h2>Highlighted Projects</h2><br><br>
+            
+            <!-- NEW CAROUSEL WRAPPERS & DUPLICATED SET -->
+            <div class="carousel-container">
+                <div class="carousel-track">
+                    
+                    <!-- SET 1 -->
+                    <div class="items">
+                        <div class="item"><a href="https://www.audible.com/pd/Champions-of-Nowhere-Audiobook/B0GYFHJK9M" target="_blank" rel="noopener noreferrer"><img src="CON.jpeg" alt="CHAMPS" title="FRIGHT NIGHT AUDIO"></a></div>
+                        <div class="item"><a href="https://www.audible.com/series/Blackout-Chronicles-Audiobooks/B0GMK7ZM17" target="_blank" rel="noopener noreferrer"><img src="blackout.jpg" alt="Blackout Chromicles" title="AETHON"></a></div>
+                        <div class="item"><a href="https://www.audible.com/pd/Book-of-the-Dead-4-Vengeance-Audiobook/B0GF9NSVCT" target="_blank" rel="noopener noreferrer"><img src="BODIV.jpg" alt="BODIV" title="AETHON"></a></div>
+                        <div class="item"><a href="https://www.audible.com/pd/No-One-Was-Ever-Really-in-This-Place-Audiobook/B0HD1FLMKD" target="_blank" rel="noopener noreferrer"><img src="SALT.jpeg" alt="SALT" title="WICKED HOUSE PUBLISHING"></a></div>
+                        <div class="item"><a href="https://www.audible.com/pd/Roverpowered-6-Audiobook/B0HFTC5P3W" target="_blank" rel="noopener noreferrer"><img src="roverpowered.jpg" alt="WOOF" title="WOOF"></a></div>
+                        <div class="item"><a href="https://libro.fm/audiobooks/9798347349241-jj-y-frijolito" target="_blank" rel="noopener noreferrer"><img src="JJyFri.jpg" alt="WOOF" title="JJ Y Frijolito"></a></div>
+                    </div>
+                    
+                    <!-- SET 2 (Identical Duplicate for the endless loop) -->
+                     <div class="items">
+                        <div class="item"><a href="https://www.audible.com/pd/Champions-of-Nowhere-Audiobook/B0GYFHJK9M" target="_blank" rel="noopener noreferrer"><img src="CON.jpeg" alt="CHAMPS" title="FRIGHT NIGHT AUDIO"></a></div>
+                        <div class="item"><a href="https://www.audible.com/series/Blackout-Chronicles-Audiobooks/B0GMK7ZM17" target="_blank" rel="noopener noreferrer"><img src="blackout.jpg" alt="Blackout Chromicles" title="AETHON"></a></div>
+                        <div class="item"><a href="https://www.audible.com/pd/Book-of-the-Dead-4-Vengeance-Audiobook/B0GF9NSVCT" target="_blank" rel="noopener noreferrer"><img src="BODIV.jpg" alt="DTC" title="AETHON"></a></div>
+                        <div class="item"><a href="https://www.audible.com/pd/No-One-Was-Ever-Really-in-This-Place-Audiobook/B0HD1FLMKD" target="_blank" rel="noopener noreferrer"><img src="SALT.jpeg" alt="SALT" title="WICKED HOUSE PUBLISHING"></a></div>
+                        <div class="item"><a href="https://www.audible.com/pd/Roverpowered-6-Audiobook/B0HFTC5P3W" target="_blank" rel="noopener noreferrer"><img src="roverpowered.jpg" alt="WOOF" title="AETHON"></a></div>
+                        <div class="item"><a href="https://libro.fm/audiobooks/9798347349241-jj-y-frijolito" target="_blank" rel="noopener noreferrer"><img src="JJyFri.jpg" alt="WOOF" title="JJ Y Frijolito"></a></div>
+                    </div>
+
+                </div>
+            </div>
+            <br><br>
+        </section>
     </div>
+
+    <!-- SERVICES SECTION -->
     <div class="services">
         <section id="services">
             <h2>Services</h2>
-            <div style="overflow-x: auto";>
-           <table>
-            <colgroup>
-                <col class="column-one-color">
-                <col class="column-two-color">
-                <col class="column-three-color">
-              </colgroup>
-            <tr>
-              <th>Website Development <br>& Design</th> <!-- <a class="webdev" href="webdev.html">Website Development <br>& Design</a>-->
-             
-              <th>Branding & Design</th>
-              <th>Merch & Customization</th>
-            </tr>
-            <tr>
-              <td>WordPress Development<hr></td>
-              <td>Naming<hr></td>
-              <td>Custom T-Shirts<hr></td>
-            </tr>
-            <tr>
-              <td>UI/UX Design<hr></td>
-              <td>Logo Design<hr></td>
-              <td>Premium Business Cards<hr></td>
-            </tr>
-            <tr>
-                <td>Custom Web Development<hr></td>
-                <td>Graphics & Illustration<hr></td>
-                <td>Custom Tumblers<hr></td>
-            </tr>
-            <tr>
-                <td>Website Updating/Refresh<hr></td>
-                <td>Brand Creation<hr></td>
-                <td>Custom Business Signs<hr></td>
-            </tr>
-            <tr>
-                <td>eCommerce Development<hr></td>
-                <td>Brand Refresh<hr></td>
-                <td>Stationary/Writing<hr></td>
-            </tr>
-            <tr>
-                <td>Shopify Development<hr></td>
-                <td>Social Media Consulting/Scheduling<hr></td>
-                <td>Merch Design<hr></td>
-            </tr>
-          </table>
-        </div>
+            <div style="overflow-x: auto;">
+                <table>
+                    <colgroup>
+                        <col class="column-one-color">
+                        <col class="column-two-color">
+                        <col class="column-three-color">
+                    </colgroup>
+                    <tr>
+                        <th><a href="contactForm.html">Audiobook Services / <br>Post Production </a><br></th> 
+                        <th> <a href="contactForm.html">Web Development</a> <br> </th>
+                        <th><a href="contactForm.html">Social Media Management</a><br> </th>
+                    </tr>
+                    <tr>
+                        <td>Spanish Language Pronunciations<hr></td>
+                        <td>Custom Websites<hr></td>
+                        <td>Video Editing<hr></td>
+                    </tr>
+                    <tr>
+                        <td> </td>
+                        <td>SEO Optimization<hr></td>
+                        <td>Social media brand vizualization<hr></td>
+                    </tr>
+                    <tr>
+                        <td>Proofing<hr></td>
+                        <td>eCommerce Development<hr></td>
+                        <td>Custom graphics / posts<hr></td>
+                    </tr>
+                    <tr>
+                        <td> </td>
+                        <td>Web Application Development<hr></td>
+                        <td>Niche identification and development<hr></td>
+                    </tr>
+                    <tr>
+                        <td>Editing & Mastering<hr></td>
+                        <td>eCommerce Management<hr></td>
+                        <td>Giveaway management<hr></td>
+                    </tr>
+                    <tr>
+                        <td> </td>
+                        <td>Website refresh / management<hr></td>
+                        <td>Facebook / Instagram / Tiktok<hr></td>
+                    </tr>
+                </table>
+            </div>
         </section>
     </div>
+
+    <!-- ABOUT SECTION -->
     <div class="About">
         <section id="About">
             <h2>About</h2>
-            <p> Sister Pixel was born when 2 creatives, one from a creative
-                background, and one from a technical background got together 
-                in hopes to help small businesses grow and suceed. At Sister Pixel 
-                we believe that it is extremely important for our customers to feel and be 
-                seen, not only by us, but their target audience.  
-                Based in Houston, TX and Orlando Fl. A small business for small businesses. Our philosophy here, 
-                is to always be honest and transparent, so pricing and service price ranges will be available on the 
-                sisterpixel.com website as our company continues to grow, and will be updated as such. 
+            <p> Sister Pixel Freelance was built to give small businesses and independent creators a technical partner they can actually trust. 
+                Based in the Houston area, our studio connects you with top-tier web development, meticulous audiobook post-production, 
+                and engaging social media management.
+                <br><br>By operating as a flexible freelance network led by a technical expert, 
+                we bring together the exact creative and engineering talent required for your specific project. 
+                You get the robust capabilities of a full-service agency—spanning custom Shopify builds to audio mastering—with the honest, 
+                straightforward communication of a small business. We believe in radical transparency, keeping our pricing and capabilities 
+                completely open so you know exactly what to expect from day one.
             </p>
+        </section>
     </div>
-    </section>
-</div>
-<div class="Socials">
-    <section id="Socials">
-        <h2>Let's Get Social!</h2>
-        <p>Follow us on <a href="https://www.facebook.com/share/19oZP4AQWh/">Facebook</a> and 
-            <a href="https://www.instagram.com/sisterpixeldesign?igsh=MW1xYng1MXFqa3J0eg==">Instagram</a> for weekly updates and 
-             seasonal discounts! <br>
-             <a href="https://www.facebook.com/share/19oZP4AQWh/"><img src="Facebook.png" alt="Book of Face" style="width:100px;height:100px;"></a>
-             <a href="https://www.instagram.com/sisterpixeldesign?igsh=MW1xYng1MXFqa3J0eg=="><img src="Instagram.png" alt="The Gram" style="width:100px;height:100px;"></a></p>
-</div>
-</section>
-</div>
-<hr>
-<script src="script.js"></script>
+
+    <!-- SOCIALS SECTION -->
+    <div class="Socials">
+        <section id="Socials">
+            <h2>Let's Get Social!</h2>
+            <p>Follow us on <a href="https://www.facebook.com/share/19oZP4AQWh/" target="_blank" rel="noopener noreferrer">Facebook</a> and 
+                <a href="https://www.instagram.com/sisterpixel.freelance/" target="_blank" rel="noopener noreferrer">Instagram</a> for weekly updates and 
+                seasonal discounts! <br>
+                <a href="https://www.facebook.com/share/19oZP4AQWh/" target="_blank" rel="noopener noreferrer"><img src="fb.png" alt="Book of Face" style="width:50px;height:50px;"></a>
+                <a href="https://www.instagram.com/sisterpixel.freelance/" target="_blank" rel="noopener noreferrer"><img src="ig.png" alt="The Gram" style="width:50px;height:50px;"></a>
+                <a href="https://github.com/barajmar" target="_blank" rel="noopener noreferrer"><img src="git.png" alt="Book of Face" style="width:50px;height:50px;"></a>
+                <a href="https://www.linkedin.com/in/maria-barajas-57960398/" target="_blank" rel="noopener noreferrer"><img src="linkedIn.png" alt="The Gram" style="width:50px;height:50px;"></a>
+            </p>
+        </section>
+    </div>
+    
+    <hr>
+    <script src="script.js"></script>
 </body>
 <footer>
     © 2025 Sister Pixel <a href="mailto: maria@sisterpixel.com">info</a>
 </footer>
 </html>
+
+<!--The aethon logo works at style="width:600px; height:200px; border-radius:1rem;" -->
