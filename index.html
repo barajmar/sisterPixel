@@ -1,153 +1,58 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" href="favicon.ico">
-    <title>Sister Pixel</title>
-    <link rel="stylesheet" href="main.css">    
-</head>
-<body>
-    <!-- Navigation bar-->
-    <nav>
-        <div class="topdiv">
-            <a class="topmenu" href="#Work">Work</a>
-            <a class="topmenu" href="#services">Services</a>
-            <a class="topmenu" href="#About">About</a>
-            <button onclick="document.location='contactForm.html'">Contact Us</button>
-        </div>  
-    </nav>
+<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Software engineering, web development, and audiobook post-production by Maria Barajas. Explore Sister Pixel’s selected projects."><title>Sister Pixel — Code. Craft. Character.</title><style>
+:root{--paper:#fff6e9;--ink:#252321;--pink:#ec78b8;--line:#d6cabc;--muted:#696158}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:96px}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif}button,a{-webkit-tap-highlight-color:transparent}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid #a33c7a;outline-offset:5px}.mono{font-family:'Courier New',monospace;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}.wrap{max-width:1240px;margin:auto;padding:0 48px}header{position:sticky;top:0;z-index:10;background:#fff6e9f5;border-bottom:1px solid var(--line);backdrop-filter:blur(15px)}nav{height:85px;display:flex;align-items:center;gap:36px}.brand{margin-right:auto;font-family:'Courier New',monospace;font-weight:900;font-size:22px;letter-spacing:-1.5px}.brand span{color:#bd347e}.star{display:inline-block;color:#b8347b;margin-right:7px}nav>a:not(.brand){font-size:13px;font-weight:700}.navcta{border:1px solid var(--ink);padding:12px 18px;border-radius:4px}.hero{padding-top:65px}.eyebrow{display:flex;align-items:center;gap:10px}.dot{width:7px;height:7px;background:#a23b77;box-shadow:3px 3px 0 #f5c0df}.herogrid{display:grid;grid-template-columns:1.05fr 1fr;gap:15px;align-items:center;min-height:510px}h1{font-size:clamp(54px,6.5vw,88px);line-height:1.01;letter-spacing:-5px;margin:25px 0}h1 em{font-family:Georgia,serif;font-weight:400;color:#bb397d}p{line-height:1.7}.intro{max-width:470px;font-size:17px;color:var(--muted)}.actions{display:flex;align-items:center;gap:24px;margin:30px 0}.btn{padding:16px 23px;border:1px solid var(--ink);background:var(--ink);color:var(--paper);border-radius:3px;font-weight:700;font-size:13px;display:inline-flex;justify-content:center;gap:30px}.btn:hover{background:#a33475;border-color:#a33475}.textlink{font-size:13px;border-bottom:1px solid var(--ink);padding:7px 0}.art{position:relative;height:470px;display:flex;align-items:center;justify-content:center;perspective:900px;background-image:linear-gradient(#c3b8aa35 1px,transparent 1px),linear-gradient(90deg,#c3b8aa35 1px,transparent 1px);background-size:32px 32px;border:1px solid var(--line);border-radius:50% 50% 4px 4px;isolation:isolate}.orb{position:absolute;width:290px;height:290px;border-radius:50%;background:#f1a0cd;z-index:-1;filter:blur(1px)}.logospin{position:relative;width:100%;height:360px;transform-style:preserve-3d;animation:spin 2s ease-in-out}.logospin img{position:absolute;width:125%;height:auto;left:50%;top:50%;transform:translate(-50%,-50%);filter:drop-shadow(1px 2px 0 #7d3458) drop-shadow(2px 3px 0 #7d3458) drop-shadow(2px 4px 0 #7d3458) drop-shadow(0 18px 8px #52244122)}@keyframes spin{0%{transform:rotateY(-85deg)}70%{transform:rotateY(375deg)}100%{transform:rotateY(360deg)}}.spinbtn{position:absolute;bottom:20px;background:var(--paper);border:1px solid var(--ink);padding:10px 15px;border-radius:30px;font:11px 'Courier New',monospace;font-weight:bold}.tinylabel{position:absolute;top:35px;left:25px;font:10px 'Courier New',monospace;letter-spacing:.07em}.cross{position:absolute;font:40px 'Courier New',monospace;color:#a03373;right:12px;top:100px}.artnote{position:absolute;right:-12px;bottom:77px;transform:rotate(-6deg);background:var(--ink);color:var(--paper);padding:13px 16px;font:11px 'Courier New',monospace;box-shadow:4px 4px 0 var(--pink)}.skillstrip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:42px 0 0;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:22px 0;color:var(--muted);font:11px 'Courier New',monospace;font-weight:700;letter-spacing:.06em}.skillstrip b{color:#bb397d;font-size:17px}section{padding:95px 0}section.wrap{padding:95px 48px}.sectiontop{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:32px}h2{font-size:48px;letter-spacing:-2px;line-height:1.1;margin:13px 0 0}.sectiontop p{max-width:330px;color:var(--muted);font-size:14px;margin:0}.filters{display:flex;gap:8px;margin-bottom:28px;flex-wrap:wrap}.filter{border:1px solid var(--line);background:transparent;border-radius:30px;padding:10px 17px;font:11px 'Courier New',monospace}.filter.active{background:var(--ink);color:var(--paper);border-color:var(--ink)}.projects{display:grid;grid-template-columns:1fr 1fr;gap:28px}.project[hidden]{display:none}.project{min-width:0}.projectvisual{height:310px;padding:35px;background:#e8c4d8;border:1px solid #25232125;display:flex;align-items:center;justify-content:center;overflow:hidden;position:relative}.projectvisual.blue{background:#c7d8df}.projectvisual.audio{background:#e5c996}.projectvisual:hover .browsermock{transform:translateY(-6px) rotate(-1deg)}.browsermock{width:100%;background:#fffdf8;box-shadow:9px 12px 0 #25232117;border:1px solid var(--ink);transition:transform .3s}.browserbar{height:23px;border-bottom:1px solid #3333;font:9px 'Courier New',monospace;display:flex;gap:4px;align-items:center;padding:0 9px}.browserbar i{width:4px;height:4px;background:#8a8178;border-radius:50%}.browserbar span{margin:auto;color:#777}.mockbody{padding:23px;display:grid;grid-template-columns:1.3fr 1fr;gap:10px;min-height:165px}.mockbody h3{font-family:Georgia,serif;font-size:31px;margin:12px 0;line-height:1.05;font-weight:400}.mockbody small{font:7px 'Courier New',monospace}.mockbody p{font-size:8px;line-height:1.5;max-width:150px}.mockbutton{display:inline-block;background:#222;color:white;font-size:7px;padding:7px 11px}.mic{height:100px;width:46px;background:repeating-linear-gradient(0deg,#bd9f76 0 2px,#3d3933 2px 4px);border:5px solid #333;border-radius:23px;margin:13px auto;position:relative;transform:rotate(9deg)}.mic:after{content:'';position:absolute;width:6px;height:50px;background:#333;top:90px;left:15px}.taxbody{background:#082a40;color:#fbf1d6}.taxbody h3{font-size:26px}.taxseal{font-size:62px;display:grid;place-items:center;color:#cfab6b}.caption{display:flex;justify-content:space-between;align-items:center;padding-top:20px;gap:15px}.caption h3{font-size:20px;margin:0 0 7px;letter-spacing:-.4px}.caption p{font-size:12px;margin:0;color:var(--muted)}.arrow{border-radius:50%;border:1px solid var(--line);width:38px;height:38px;display:grid;place-items:center;background:transparent}.projectnote{font-size:11px;color:var(--muted);margin:22px 0 0}.audioart{display:flex;gap:12px;align-items:center;width:100%;height:100%}.book{background:#242630;color:#fff;padding:24px 13px;width:45%;height:210px;box-shadow:7px 7px #0002;text-align:center;display:flex;flex-direction:column;justify-content:center;font-family:Georgia,serif;font-size:23px}.book.second{background:#822c4c;transform:rotate(7deg)}.book small{font:8px 'Courier New',monospace;display:block;margin-top:20px}.services{background:var(--ink);color:var(--paper);padding:80px 0}.services .mono{color:#f0a6d0}.servicegrid{display:grid;grid-template-columns:1.3fr 1fr 1fr;margin-top:40px}.service{padding:0 30px;border-left:1px solid #ffffff30}.service:first-child{padding-left:0;border:0}.service .num{font:12px 'Courier New',monospace;color:var(--pink)}.service h3{font-size:25px;letter-spacing:-.7px;margin:25px 0 14px}.service p{color:#c5bdb5;font-size:14px;max-width:270px}.service ul{list-style:none;padding:0;font:11px/2.3 'Courier New',monospace;color:#e0d8cd}.service a{display:inline-block;margin-top:18px;font-size:12px;color:#f6aad4;border-bottom:1px solid #f6aad4;padding-bottom:5px}.aboutgrid{display:grid;grid-template-columns:.8fr 1.2fr;gap:90px;align-items:center}.idcard{background:#edb9d4;border:1px solid var(--ink);padding:35px;box-shadow:9px 9px 0 #e1d4c4;transform:rotate(-3deg)}.pixelportrait{font:70px 'Courier New',monospace;padding:30px 0;color:#4a2940}.idcard h3{font-size:29px;letter-spacing:-1px;margin:20px 0 5px}.idcard p{font:11px/1.8 'Courier New',monospace}.idbottom{border-top:1px solid #25232155;padding-top:18px;display:flex;justify-content:space-between;font:10px 'Courier New',monospace}.aboutcopy p{font-size:16px;color:var(--muted);max-width:500px}.aboutlinks{display:flex;gap:25px;margin-top:25px}.contact{padding:65px 0;background:var(--pink);border-top:1px solid var(--ink);border-bottom:1px solid var(--ink)}.contactinner{display:flex;justify-content:space-between;gap:25px;align-items:center}.contact h2{font-size:56px;max-width:600px}.contact p{font-size:14px}.contact .btn{white-space:nowrap}.footer{padding:30px 0;display:flex;justify-content:space-between;font:10px 'Courier New',monospace}.concept{font:10px 'Courier New',monospace;color:var(--muted);border-bottom:1px solid var(--line);padding:10px 0;text-align:center}.modal{border:1px solid var(--ink);background:var(--paper);max-width:520px;padding:35px;color:var(--ink)}.modal::backdrop{background:#25232199}.modal h3{font-size:28px;margin:10px 0}.modal p{color:var(--muted);font-size:14px}.close{float:right;background:none;border:0;font-size:24px}.modal .mono{color:#a33475}.reveal{animation:appear .6s both}@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}@media(min-width:1500px){.wrap{max-width:1370px}.herogrid{min-height:580px}.art{height:510px}}@media(max-width:800px){.wrap{padding:0 24px}nav{height:72px;gap:18px}nav>a:not(.brand){font-size:11px}.brand{font-size:19px}nav .navcta{display:none}.hero{padding-top:35px}.herogrid{grid-template-columns:1fr;gap:30px}h1{font-size:65px;letter-spacing:-3.5px}.intro{font-size:16px}.art{height:390px;max-width:500px;width:100%;margin:auto}.logospin img{width:110%}.skillstrip{flex-wrap:wrap;justify-content:center;font-size:9px;margin-top:35px}.skillstrip b{display:none}section{padding:65px 0}section.wrap{padding:65px 24px}h2{font-size:38px}.sectiontop{display:block}.sectiontop p{margin-top:20px}.projects{grid-template-columns:1fr}.projectvisual{height:290px}.servicegrid{grid-template-columns:1fr;gap:30px}.service{padding:25px 0 0;border-left:0;border-top:1px solid #fff3}.service p{max-width:100%}.service h3{margin-top:15px}.aboutgrid{grid-template-columns:1fr;gap:55px}.idcard{max-width:400px}.contactinner{display:block}.contact h2{font-size:44px}.footer{gap:20px;line-height:1.6}.concept{font-size:8px}.artnote{right:2px}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
 
-    <div class="bgimg">
-        <br>
-        <h1>WEB DEV · AUDIOBOOK POST</h1><hr>
-    </div>
-    
-    <button onclick="topFunction()" id="myBtn" title="Go to top">Top</button>
+.audiobook-project{grid-column:1/-1;margin-top:25px;padding-top:32px;border-top:1px solid var(--line);min-width:0}.audio-heading{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-bottom:22px}.audio-heading h3{font-size:30px;letter-spacing:-1px;margin:12px 0 8px}.audio-heading p{font-size:16px;color:var(--muted);margin:0}.carousel-pause{flex-shrink:0;background:transparent;border:1px solid var(--ink);border-radius:4px;padding:12px 16px;font-size:14px}.carousel-pause:hover{background:#f4d2e6}.carousel-container{width:100%;overflow:hidden;position:relative;padding:12px 0}.carousel-track{display:flex;width:max-content;will-change:transform}.carousel-track .items{display:flex;flex-shrink:0;gap:24px;padding-right:24px}.carousel-track .item{flex-shrink:0;transition:transform .25s}.carousel-track .item:hover{transform:translateY(-6px)}.carousel-track a{display:block;border-radius:8px}.carousel-track a:focus-visible{outline-offset:3px}.carousel-track img{display:block;width:240px;height:240px;object-fit:cover;border-radius:8px;border:1px solid #25232125}.carousel-hint{font-size:13px;color:var(--muted);margin:15px 0 0}@media(max-width:800px){.audio-heading{align-items:flex-start;flex-direction:column;gap:16px}.audio-heading h3{font-size:26px}.carousel-track img{width:180px;height:180px}.carousel-track .items{gap:16px;padding-right:16px}}@media(prefers-reduced-motion:reduce){.carousel-container{overflow-x:auto}.carousel-track{transform:none!important}.carousel-track .items[aria-hidden]{display:none}.carousel-track .item:hover{transform:none}}
 
-    <!-- WORK / CAROUSEL SECTION -->
-    <div class="Work">
-        <section id="Work">
-            <h2>Highlighted Projects</h2><br><br>
-            
-            <!-- NEW CAROUSEL WRAPPERS & DUPLICATED SET -->
-            <div class="carousel-container">
-                <div class="carousel-track">
-                    
-                    <!-- SET 1 -->
-                    <div class="items">
-                        <div class="item"><a href="https://www.audible.com/pd/Champions-of-Nowhere-Audiobook/B0GYFHJK9M" target="_blank" rel="noopener noreferrer"><img src="CON.jpeg" alt="CHAMPS" title="FRIGHT NIGHT AUDIO"></a></div>
-                        <div class="item"><a href="https://www.audible.com/series/Blackout-Chronicles-Audiobooks/B0GMK7ZM17" target="_blank" rel="noopener noreferrer"><img src="blackout.jpg" alt="Blackout Chromicles" title="AETHON"></a></div>
-                        <div class="item"><a href="https://www.audible.com/pd/Book-of-the-Dead-4-Vengeance-Audiobook/B0GF9NSVCT" target="_blank" rel="noopener noreferrer"><img src="BODIV.jpg" alt="BODIV" title="AETHON"></a></div>
-                        <div class="item"><a href="https://www.audible.com/pd/No-One-Was-Ever-Really-in-This-Place-Audiobook/B0HD1FLMKD" target="_blank" rel="noopener noreferrer"><img src="SALT.jpeg" alt="SALT" title="WICKED HOUSE PUBLISHING"></a></div>
-                        <div class="item"><a href="https://www.audible.com/pd/Roverpowered-6-Audiobook/B0HFTC5P3W" target="_blank" rel="noopener noreferrer"><img src="roverpowered.jpg" alt="WOOF" title="WOOF"></a></div>
-                        <div class="item"><a href="https://libro.fm/audiobooks/9798347349241-jj-y-frijolito" target="_blank" rel="noopener noreferrer"><img src="JJyFri.jpg" alt="WOOF" title="JJ Y Frijolito"></a></div>
-                    </div>
-                    
-                    <!-- SET 2 (Identical Duplicate for the endless loop) -->
-                     <div class="items">
-                        <div class="item"><a href="https://www.audible.com/pd/Champions-of-Nowhere-Audiobook/B0GYFHJK9M" target="_blank" rel="noopener noreferrer"><img src="CON.jpeg" alt="CHAMPS" title="FRIGHT NIGHT AUDIO"></a></div>
-                        <div class="item"><a href="https://www.audible.com/series/Blackout-Chronicles-Audiobooks/B0GMK7ZM17" target="_blank" rel="noopener noreferrer"><img src="blackout.jpg" alt="Blackout Chromicles" title="AETHON"></a></div>
-                        <div class="item"><a href="https://www.audible.com/pd/Book-of-the-Dead-4-Vengeance-Audiobook/B0GF9NSVCT" target="_blank" rel="noopener noreferrer"><img src="BODIV.jpg" alt="DTC" title="AETHON"></a></div>
-                        <div class="item"><a href="https://www.audible.com/pd/No-One-Was-Ever-Really-in-This-Place-Audiobook/B0HD1FLMKD" target="_blank" rel="noopener noreferrer"><img src="SALT.jpeg" alt="SALT" title="WICKED HOUSE PUBLISHING"></a></div>
-                        <div class="item"><a href="https://www.audible.com/pd/Roverpowered-6-Audiobook/B0HFTC5P3W" target="_blank" rel="noopener noreferrer"><img src="roverpowered.jpg" alt="WOOF" title="AETHON"></a></div>
-                        <div class="item"><a href="https://libro.fm/audiobooks/9798347349241-jj-y-frijolito" target="_blank" rel="noopener noreferrer"><img src="JJyFri.jpg" alt="WOOF" title="JJ Y Frijolito"></a></div>
-                    </div>
+.featured-case{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);background:#fffaf2;border:1px solid var(--line)}
+.case-image{background:#ead1df;margin:0;padding:20px;display:grid;place-items:center}
+.case-image img{display:block;width:100%;height:auto;border:1px solid var(--line)}
+.case-copy{padding:clamp(22px,4vw,52px);align-self:center}
+.case-copy h3{font-size:clamp(1.9rem,4vw,2.7rem);line-height:1.05;letter-spacing:-.04em;margin:.35em 0}
+.case-copy p{font-size:1rem;line-height:1.55;color:var(--muted);margin:0 0 1em}
+.case-copy .textlink{font-size:1rem}
+.filter{font-size:.875rem;min-height:44px}
+@media(max-width:800px){.featured-case{grid-template-columns:1fr}.case-image{padding:12px}.contact .btn{white-space:normal}}
+.projectvisual.tax-preview{margin:0;padding:16px}.tax-preview img{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;border:1px solid var(--line)}.coming-soon{margin:0;color:var(--ink);font-size:clamp(1.35rem,3vw,2rem);letter-spacing:-.03em;font-weight:700}
+.legacy-anchor{display:block;height:0;scroll-margin-top:6rem}</style><link rel="icon" href="favicon.ico"></head><body><header><nav class="wrap"><a class="brand" href="#home"><span class="star">✦</span>sister<span>pixel</span></a><a href="#work">Work</a><a href="#services">Services</a><a href="#about">About</a><a class="navcta" href="#contact">Let's talk ↗</a></nav></header><main><div class="hero wrap" id="home"><div class="eyebrow mono"><span class="dot"></span>Independent spirit. Engineering mind.</div><div class="herogrid"><div><h1>A little pixel.<br>A lot of<br><em>possibility.</em></h1><p class="intro">I'm Maria — software engineer, web developer, and the detail-obsessed human behind Sister Pixel.</p><div class="actions"><a class="btn" href="#work">Explore my work <span>↘</span></a><a class="textlink" href="#contact">Have a project in mind? ↗</a></div></div><div class="art"><span class="tinylabel">SISTER PIXEL / IN FULL DIMENSION</span><div class="orb"></div><div class="logospin" id="logo"><img src="assets/logo.png" alt="Sister Pixel Freelance"></div><span class="cross" aria-hidden="true">✦</span><span class="artnote">built with a human touch_</span><button class="spinbtn" id="spin">↻ GIVE IT A SPIN</button></div></div><div class="skillstrip"><span>SOFTWARE ENGINEERING</span><b>✦</b><span>CUSTOM WEBSITES</span><b>✦</b><span>AUDIOBOOK POST-PRODUCTION</span><b>✦</b><span>ENGLISH + ESPAÑOL</span></div></div>
+<span id="Work" class="legacy-anchor" aria-hidden="true"></span><section class="wrap" id="work"><div class="sectiontop"><div><span class="mono">01 / Selected work</span><h2>Selected projects</h2></div><p>Websites and online shops I’ve built, plus selected audiobook post-production work.</p></div><div class="filters" aria-label="Project categories"><button type="button" class="filter active" data-filter="web" aria-pressed="true">Web &amp; Software</button><button type="button" class="filter" data-filter="audio" aria-pressed="false">Audiobook post</button><button type="button" class="filter" data-filter="all" aria-pressed="false">All work</button></div><div class="projects">
+<article class="project featured-case" data-category="web" aria-labelledby="casa-title">
+  <figure class="case-image"><img src="assets/la-casa-de-nerd-storefront.jpg" width="1333" height="920" loading="lazy" alt="La Casa de Nerd storefront showing its Welcome Adventurers banner and the first row of products"></figure>
+  <div class="case-copy">
+    <span class="mono">Featured case study · E-commerce</span>
+    <h3 id="casa-title">La Casa de Nerd</h3>
+    <p>I built an online shop for my nerdy streetwear brand, with a mix of products fulfilled through Printful and pieces I make myself. I set up the catalog and checkout in Hostinger and connected Printful so those orders go straight to fulfillment.</p>
+    <p><strong>First live order:</strong> The order reached Printful and received a delivery estimate.</p>
+    <a class="textlink" href="https://lacasadenerd.com/shop">Visit the live shop</a>
+  </div>
+</article><article class="project" data-category="web" aria-labelledby="joey-title">
+  <div class="projectvisual"><p class="coming-soon">Coming soon</p></div>
+  <div class="caption"><div><h3 id="joey-title">Voice of Joey</h3><p>Client website · Web development</p></div></div>
+</article>
+<article class="project" data-category="web" aria-labelledby="tax-title">
+  <figure class="projectvisual blue tax-preview">
+    <img src="assets/barajas-tax-consulting-homepage.jpg" width="1363" height="763" loading="lazy" alt="Barajas Tax Consulting’s live homepage with a Spanish headline over a photo of The Woodlands">
+  </figure>
+  <div class="caption"><div><h3 id="tax-title">Barajas Tax &amp; Consulting</h3><p>Client website · Bilingual experience</p></div><button class="arrow" data-project="tax" aria-label="Read about Barajas Tax">↗</button></div>
+</article>
+<article class="project audiobook-project" data-category="audio" id="audiobook-work"><div class="audio-heading"><div><span class="mono">Audiobook post-production</span><h3>Stories I've helped bring to life.</h3><p>Explore selected audiobook projects.</p></div><button class="carousel-pause" type="button" aria-pressed="false">Pause carousel</button></div><div class="carousel-container" role="region" aria-label="Selected audiobooks"><div class="carousel-track"><div class="items">
+                        <div class="item"><a href="https://www.audible.com/pd/Champions-of-Nowhere-Audiobook/B0GYFHJK9M" target="_blank" rel="noopener noreferrer"><img src="assets/audiobooks/CON.jpeg" alt="Champions of Nowhere" width="240" height="240" loading="eager"></a></div>
+                        <div class="item"><a href="https://www.audible.com/series/Blackout-Chronicles-Audiobooks/B0GMK7ZM17" target="_blank" rel="noopener noreferrer"><img src="assets/audiobooks/blackout.jpg" alt="Blackout Chronicles" width="240" height="240" loading="eager"></a></div>
+                        <div class="item"><a href="https://www.audible.com/pd/Book-of-the-Dead-4-Vengeance-Audiobook/B0GF9NSVCT" target="_blank" rel="noopener noreferrer"><img src="assets/audiobooks/BODIV.jpg" alt="Book of the Dead IV: Vengeance" width="240" height="240" loading="eager"></a></div>
+                        <div class="item"><a href="https://www.audible.com/pd/No-One-Was-Ever-Really-in-This-Place-Audiobook/B0HD1FLMKD" target="_blank" rel="noopener noreferrer"><img src="assets/audiobooks/SALT.jpeg" alt="No One Was Ever Really in This Place" width="240" height="240" loading="eager"></a></div>
+                        <div class="item"><a href="https://www.audible.com/pd/Roverpowered-6-Audiobook/B0HFTC5P3W" target="_blank" rel="noopener noreferrer"><img src="assets/audiobooks/roverpowered.jpg" alt="Roverpowered 6" width="240" height="240" loading="eager"></a></div>
+                        <div class="item"><a href="https://libro.fm/audiobooks/9798347349241-jj-y-frijolito" target="_blank" rel="noopener noreferrer"><img src="assets/audiobooks/JJyFri.jpg" alt="JJ y Frijolito" width="240" height="240" loading="eager"></a></div>
+                    </div><div class="items" aria-hidden="true">
+                        <div class="item"><a tabindex="-1" href="https://www.audible.com/pd/Champions-of-Nowhere-Audiobook/B0GYFHJK9M" target="_blank" rel="noopener noreferrer"><img src="assets/audiobooks/CON.jpeg" alt="Champions of Nowhere" width="240" height="240" loading="eager"></a></div>
+                        <div class="item"><a tabindex="-1" href="https://www.audible.com/series/Blackout-Chronicles-Audiobooks/B0GMK7ZM17" target="_blank" rel="noopener noreferrer"><img src="assets/audiobooks/blackout.jpg" alt="Blackout Chronicles" width="240" height="240" loading="eager"></a></div>
+                        <div class="item"><a tabindex="-1" href="https://www.audible.com/pd/Book-of-the-Dead-4-Vengeance-Audiobook/B0GF9NSVCT" target="_blank" rel="noopener noreferrer"><img src="assets/audiobooks/BODIV.jpg" alt="Book of the Dead IV: Vengeance" width="240" height="240" loading="eager"></a></div>
+                        <div class="item"><a tabindex="-1" href="https://www.audible.com/pd/No-One-Was-Ever-Really-in-This-Place-Audiobook/B0HD1FLMKD" target="_blank" rel="noopener noreferrer"><img src="assets/audiobooks/SALT.jpeg" alt="No One Was Ever Really in This Place" width="240" height="240" loading="eager"></a></div>
+                        <div class="item"><a tabindex="-1" href="https://www.audible.com/pd/Roverpowered-6-Audiobook/B0HFTC5P3W" target="_blank" rel="noopener noreferrer"><img src="assets/audiobooks/roverpowered.jpg" alt="Roverpowered 6" width="240" height="240" loading="eager"></a></div>
+                        <div class="item"><a tabindex="-1" href="https://libro.fm/audiobooks/9798347349241-jj-y-frijolito" target="_blank" rel="noopener noreferrer"><img src="assets/audiobooks/JJyFri.jpg" alt="JJ y Frijolito" width="240" height="240" loading="eager"></a></div>
+                    </div></div></div><p class="carousel-hint">Hover or focus a cover to pause. Select a cover to explore the audiobook.</p></article></div></section>
+<section class="services" id="services"><div class="wrap"><span class="mono">02 / What I bring to the table</span><h2>Technical brain.<br>Creative range.</h2><div class="servicegrid"><article class="service"><span class="num">[ 01 ]</span><h3>Code & development</h3><p>Custom websites and web experiences with thought behind every interaction.</p><ul><li>↳ Websites & web applications</li><li>↳ Responsive, bilingual experiences</li><li>↳ Website updates & ongoing care</li></ul><a href="contactForm.html">Tell me about your website project</a></article><article class="service"><span class="num">[ 02 ]</span><h3>Audio & storytelling</h3><p>Careful post-production that helps narrators and publishers deliver their best work.</p><ul><li>↳ Audiobook proofing</li><li>↳ Editing & mastering</li><li>↳ Spanish pronunciation support</li></ul><a href="mailto:maria@sisterpixel.com?subject=Audiobook%20inquiry">Let's talk audio ↗</a></article><article class="service"><span class="num">[ 03 ]</span><h3>Creative support</h3><p>A consistent presence for small businesses with a lot on their plate.</p><ul><li>↳ Social media management</li><li>↳ Custom graphics & content</li><li>↳ Video editing</li></ul><a href="mailto:maria@sisterpixel.com?subject=Creative%20support%20inquiry">Tell me what you need ↗</a></article></div></div></section>
+<span id="About" class="legacy-anchor" aria-hidden="true"></span><section class="wrap" id="about"><div class="aboutgrid"><div class="idcard"><span class="mono">Meet your developer</span><div class="pixelportrait" aria-hidden="true">{ m.b. }</div><h3>Maria Barajas</h3><p>SOFTWARE ENGINEER<br>WEB DEVELOPER<br>CREATIVE PROBLEM SOLVER</p><div class="idbottom"><span>HOUSTON AREA, TX</span><span>EN / ES ✦</span></div></div><div class="aboutcopy"><span class="mono">03 / The human behind the pixels</span><h2>Hi, I'm Maria.<br>I care about the details.</h2><p>My background spans software engineering at Garmin, building websites for clients, and bringing audiobooks across the finish line.</p><p>That mix shapes how I work: I like solving problems, making things feel intuitive, and catching the small things that make the finished result better.</p><p>Sister Pixel is where that technical curiosity and creative care come together.</p><div class="aboutlinks" id="Socials"><a class="textlink" href="https://github.com/barajmar" target="_blank" rel="noopener">GitHub ↗</a><a class="textlink" href="https://www.linkedin.com/in/maria-barajas-57960398/" target="_blank" rel="noopener">LinkedIn ↗</a><a class="textlink" href="https://www.instagram.com/sisterpixel.freelance/" target="_blank" rel="noopener">Instagram ↗</a><a class="textlink" href="https://www.facebook.com/share/19oZP4AQWh/" target="_blank" rel="noopener">Facebook ↗</a></div></div></div></section><section class="contact" id="contact"><div class="wrap contactinner"><div><span class="mono">Your next chapter starts here</span><h2>Have a website project in mind?</h2><p>Tell me what you’re building, what’s getting in the way, and what you’d like the website to do.</p></div><a class="btn" href="contactForm.html">Tell me about your project</a></div></section></main><footer class="wrap footer"><span>© 2026 SISTER PIXEL · MADE WITH CARE & CURIOSITY.</span><a href="#home">BACK TO TOP ↑</a></footer><dialog class="modal" id="details"><button class="close" aria-label="Close project details">×</button><span class="mono" id="modaltype"></span><h3 id="modaltitle"></h3><p id="modalcopy"></p><a class="textlink" id="modallink" href="#">Explore more ↗</a></dialog><script>
+const spin=document.querySelector('#logo');document.querySelector('#spin').onclick=()=>{spin.style.animation='none';requestAnimationFrame(()=>requestAnimationFrame(()=>{spin.style.animation='spin 2s ease-in-out'}))};const filters=document.querySelectorAll('.filter');function filterWork(value){filters.forEach(b=>{const active=b.dataset.filter===value;b.classList.toggle('active',active);b.setAttribute('aria-pressed',active)});document.querySelectorAll('.project').forEach(p=>{p.hidden=value!=='all'&&p.dataset.category!==value;p.classList.remove('reveal');if(!p.hidden)requestAnimationFrame(()=>p.classList.add('reveal'))})}filters.forEach(b=>b.onclick=()=>filterWork(b.dataset.filter));filterWork('web');const projects={tax:{title:'Barajas Tax & Consulting',type:'CLIENT WEBSITE / BILINGUAL EXPERIENCE',copy:'The live site introduces the firm’s tax and accounting services and gives individuals and businesses separate paths to the right inquiry form.',href:'https://barajastaxconsulting.com/',label:'Visit the live site ↗'},audio:{title:'Care from first listen to final master',type:'AUDIOBOOK POST-PRODUCTION',copy:'Proofing, editing, and mastering for publishers and independent narrators. Your published titles would appear here with accurate credits, approved cover art, and links to the finished audiobooks.',href:'mailto:maria@sisterpixel.com?subject=Audiobook%20post-production',label:'Talk about your audiobook ↗'}};const dialog=document.querySelector('#details');document.querySelectorAll('[data-project]').forEach(b=>b.onclick=()=>{const p=projects[b.dataset.project];document.querySelector('#modaltype').textContent=p.type;document.querySelector('#modaltitle').textContent=p.title;document.querySelector('#modalcopy').textContent=p.copy;const link=document.querySelector('#modallink');link.href=p.href;link.textContent=p.label;dialog.showModal()});document.querySelector('.close').onclick=()=>dialog.close();dialog.onclick=e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close()}};
 
-                </div>
-            </div>
-            <br><br>
-        </section>
-    </div>
-
-    <!-- SERVICES SECTION -->
-    <div class="services">
-        <section id="services">
-            <h2>Services</h2>
-            <div style="overflow-x: auto;">
-                <table>
-                    <colgroup>
-                        <col class="column-one-color">
-                        <col class="column-two-color">
-                        <col class="column-three-color">
-                    </colgroup>
-                    <tr>
-                        <th><a href="contactForm.html">Audiobook Services / <br>Post Production </a><br></th> 
-                        <th> <a href="contactForm.html">Web Development</a> <br> </th>
-                        <th><a href="contactForm.html">Social Media Management</a><br> </th>
-                    </tr>
-                    <tr>
-                        <td>Spanish Language Pronunciations<hr></td>
-                        <td>Custom Websites<hr></td>
-                        <td>Video Editing<hr></td>
-                    </tr>
-                    <tr>
-                        <td> </td>
-                        <td>SEO Optimization<hr></td>
-                        <td>Social media brand vizualization<hr></td>
-                    </tr>
-                    <tr>
-                        <td>Proofing<hr></td>
-                        <td>eCommerce Development<hr></td>
-                        <td>Custom graphics / posts<hr></td>
-                    </tr>
-                    <tr>
-                        <td> </td>
-                        <td>Web Application Development<hr></td>
-                        <td>Niche identification and development<hr></td>
-                    </tr>
-                    <tr>
-                        <td>Editing & Mastering<hr></td>
-                        <td>eCommerce Management<hr></td>
-                        <td>Giveaway management<hr></td>
-                    </tr>
-                    <tr>
-                        <td> </td>
-                        <td>Website refresh / management<hr></td>
-                        <td>Facebook / Instagram / Tiktok<hr></td>
-                    </tr>
-                </table>
-            </div>
-        </section>
-    </div>
-
-    <!-- ABOUT SECTION -->
-    <div class="About">
-        <section id="About">
-            <h2>About</h2>
-            <p> Sister Pixel Freelance was built to give small businesses and independent creators a technical partner they can actually trust. 
-                Based in the Houston area, our studio connects you with top-tier web development, meticulous audiobook post-production, 
-                and engaging social media management.
-                <br><br>By operating as a flexible freelance network led by a technical expert, 
-                we bring together the exact creative and engineering talent required for your specific project. 
-                You get the robust capabilities of a full-service agency—spanning custom Shopify builds to audio mastering—with the honest, 
-                straightforward communication of a small business. We believe in radical transparency, keeping our pricing and capabilities 
-                completely open so you know exactly what to expect from day one.
-            </p>
-        </section>
-    </div>
-
-    <!-- SOCIALS SECTION -->
-    <div class="Socials">
-        <section id="Socials">
-            <h2>Let's Get Social!</h2>
-            <p>Follow us on <a href="https://www.facebook.com/share/19oZP4AQWh/" target="_blank" rel="noopener noreferrer">Facebook</a> and 
-                <a href="https://www.instagram.com/sisterpixel.freelance/" target="_blank" rel="noopener noreferrer">Instagram</a> for weekly updates and 
-                seasonal discounts! <br>
-                <a href="https://www.facebook.com/share/19oZP4AQWh/" target="_blank" rel="noopener noreferrer"><img src="fb.png" alt="Book of Face" style="width:50px;height:50px;"></a>
-                <a href="https://www.instagram.com/sisterpixel.freelance/" target="_blank" rel="noopener noreferrer"><img src="ig.png" alt="The Gram" style="width:50px;height:50px;"></a>
-                <a href="https://github.com/barajmar" target="_blank" rel="noopener noreferrer"><img src="git.png" alt="Book of Face" style="width:50px;height:50px;"></a>
-                <a href="https://www.linkedin.com/in/maria-barajas-57960398/" target="_blank" rel="noopener noreferrer"><img src="linkedIn.png" alt="The Gram" style="width:50px;height:50px;"></a>
-            </p>
-        </section>
-    </div>
-    
-    <hr>
-    <script src="script.js"></script>
-</body>
-<footer>
-    © 2025 Sister Pixel <a href="mailto: maria@sisterpixel.com">info</a>
-</footer>
-</html>
-
-<!--The aethon logo works at style="width:600px; height:200px; border-radius:1rem;" -->
+// Adapted from Sister Pixel's original continuous carousel.
+(()=>{const carousel=document.querySelector('.carousel-container'),track=carousel.querySelector('.carousel-track'),firstSet=track.querySelector('.items'),button=document.querySelector('.carousel-pause'),motion=matchMedia('(prefers-reduced-motion: reduce)');let position=0,setWidth=0,lastTime=performance.now(),manualPause=false,hoverPause=false,focusPause=false;function measure(){setWidth=firstSet.getBoundingClientRect().width;if(setWidth)position%=setWidth}new ResizeObserver(measure).observe(firstSet);measure();carousel.addEventListener('mouseenter',()=>hoverPause=true);carousel.addEventListener('mouseleave',()=>hoverPause=false);carousel.addEventListener('focusin',()=>focusPause=true);carousel.addEventListener('focusout',e=>focusPause=carousel.contains(e.relatedTarget));function update(){button.disabled=motion.matches;button.textContent=motion.matches?'Auto-scroll off':manualPause?'Resume carousel':'Pause carousel';button.setAttribute('aria-pressed',String(manualPause));if(motion.matches){position=0;track.style.transform='none'}}button.onclick=()=>{manualPause=!manualPause;update()};motion.addEventListener('change',update);update();function animate(time){const delta=Math.min(time-lastTime,50);lastTime=time;if(!motion.matches&&!manualPause&&!hoverPause&&!focusPause&&!document.hidden&&carousel.getClientRects().length&&setWidth){position=(position+100*delta/1000)%setWidth;track.style.transform=`translate3d(${-position}px,0,0)`}requestAnimationFrame(animate)}requestAnimationFrame(animate)})();
+</script></body></html>
